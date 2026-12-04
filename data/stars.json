@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T14:17:39Z",
+  "generated_at": "2026-12-04T06:01:46Z",
   "user": "AboveColin",
   "public_repos_own": 36,
-  "total_stars": 170,
+  "total_stars": 171,
   "repos": {
     "1001TL_scripts": {
       "stars": 2,
@@ -101,7 +101,7 @@
       "archived": false
     },
     "HA-Traefik": {
-      "stars": 2,
+      "stars": 3,
       "description": "Home Assistant integration for Traefik: a device per route, named after the hostname it serves",
       "language": "Python",
       "archived": false
@@ -441,6 +441,10 @@
     [
       "2026-11-28",
       170
+    ],
+    [
+      "2026-12-04",
+      171
     ]
   ]
 }
