@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T19:03:30Z",
+  "generated_at": "2026-12-13T20:00:16Z",
   "user": "AboveColin",
   "public_repos_own": 36,
-  "total_stars": 174,
+  "total_stars": 175,
   "repos": {
     "1001TL_scripts": {
       "stars": 2,
@@ -131,7 +131,7 @@
       "archived": true
     },
     "petsseries": {
-      "stars": 4,
+      "stars": 5,
       "description": "Unofficial async Python client for the Philips Pet Series (Versuni) API: homes, devices, meals, events and the camera, with OTP login and PKCE OAuth.",
       "language": "Python",
       "archived": false
@@ -457,6 +457,10 @@
     [
       "2026-12-09",
       174
+    ],
+    [
+      "2026-12-13",
+      175
     ]
   ]
 }
