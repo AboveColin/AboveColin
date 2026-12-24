@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T20:00:16Z",
+  "generated_at": "2026-12-24T12:34:43Z",
   "user": "AboveColin",
   "public_repos_own": 36,
-  "total_stars": 175,
+  "total_stars": 176,
   "repos": {
     "1001TL_scripts": {
       "stars": 2,
@@ -113,7 +113,7 @@
       "archived": false
     },
     "jevclient": {
-      "stars": 3,
+      "stars": 4,
       "description": "Async Python client for TypeSafe Jev. Typed questions in, probabilities and choices out, no prose to parse.",
       "language": "Python",
       "archived": false
@@ -461,6 +461,10 @@
     [
       "2026-12-13",
       175
+    ],
+    [
+      "2026-12-24",
+      176
     ]
   ]
 }
