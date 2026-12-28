@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:52:36Z",
+  "generated_at": "2026-12-28T12:00:14Z",
   "user": "AboveColin",
   "public_repos_own": 36,
   "total_stars": 178,
@@ -83,7 +83,7 @@
       "archived": false
     },
     "HA-Jev": {
-      "stars": 93,
+      "stars": 92,
       "description": "Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a conversation agent for Assist.",
       "language": "Python",
       "archived": false
@@ -155,7 +155,7 @@
       "archived": false
     },
     "switchMCP": {
-      "stars": 4,
+      "stars": 5,
       "description": "Remote-manage a homebrew Nintendo Switch from an AI agent, over MCP. Atmosph\u00e8re sysmodule + Python MCP server.",
       "language": "C++",
       "archived": false
