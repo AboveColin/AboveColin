@@ -21,7 +21,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Snapshot mode only. Listing the stargazers of another repository needs a
       # token with wider reach than the Actions GITHUB_TOKEN, which is scoped to
