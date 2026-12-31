@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T13:39:32Z",
+  "generated_at": "2026-12-31T13:13:48Z",
   "user": "AboveColin",
   "public_repos_own": 37,
-  "total_stars": 179,
+  "total_stars": 180,
   "repos": {
     "1001TL_scripts": {
       "stars": 2,
@@ -83,7 +83,7 @@
       "archived": false
     },
     "HA-Jev": {
-      "stars": 92,
+      "stars": 93,
       "description": "Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a conversation agent for Assist.",
       "language": "Python",
       "archived": false
@@ -477,6 +477,10 @@
     [
       "2026-12-29",
       179
+    ],
+    [
+      "2026-12-31",
+      180
     ]
   ]
 }
