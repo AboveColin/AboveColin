@@ -28,13 +28,13 @@ reports the revision it was given.
 <!-- stars:start -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AboveColin/AboveColin/main/assets/stars-dark.svg?v=29589da9">
-    <img alt="Cumulative GitHub stars over time: 180 stars across 28 repositories" src="https://raw.githubusercontent.com/AboveColin/AboveColin/main/assets/stars-light.svg?v=29589da9" width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AboveColin/AboveColin/main/assets/stars-dark.svg?v=0f0a517b">
+    <img alt="Cumulative GitHub stars over time: 181 stars across 28 repositories" src="https://raw.githubusercontent.com/AboveColin/AboveColin/main/assets/stars-light.svg?v=0f0a517b" width="880">
   </picture>
 </p>
 
 <p align="center">
-  <strong>180</strong> stars &middot; <strong>37</strong> own public repositories &middot; <strong>28</strong> of them starred by someone &middot; last star 2026-12-31
+  <strong>181</strong> stars &middot; <strong>38</strong> own public repositories &middot; <strong>28</strong> of them starred by someone &middot; last star 2027-01-02
 </p>
 
 ### Most starred

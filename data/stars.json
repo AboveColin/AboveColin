@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T13:13:48Z",
+  "generated_at": "2027-01-02T12:22:01Z",
   "user": "AboveColin",
-  "public_repos_own": 37,
-  "total_stars": 180,
+  "public_repos_own": 38,
+  "total_stars": 181,
   "repos": {
     "1001TL_scripts": {
       "stars": 2,
@@ -89,7 +89,7 @@
       "archived": false
     },
     "HA-Liberty-Global-Gateway": {
-      "stars": 1,
+      "stars": 2,
       "description": "Home Assistant integration for Liberty Global cable gateways \u2014 Ziggo SmartWifi modem, UPC/Unitymedia Connect Box, Virgin Media Hub. DOCSIS diagnostics, presence detection, SSDP auto-discovery. Local polling.",
       "language": "Python",
       "archived": false
@@ -481,6 +481,10 @@
     [
       "2026-12-31",
       180
+    ],
+    [
+      "2027-01-02",
+      181
     ]
   ]
 }
